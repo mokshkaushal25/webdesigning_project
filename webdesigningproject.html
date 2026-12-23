@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodie - Food Ordering Website</title>
+    <style>
+        body{
+            font-family: Arial;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            color: white;
+            padding: 15px 20px;
+            position: relative;
+        }
+        .logo{
+            font-size: 20px;
+            font-weight: bold;
+            color: orange;
+        }
+        .links a, .actions a{
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+        #menu-toggle{
+            display: none;
+        }
+        .hamburger{
+            display: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+        .banner{
+            text-align: center;
+            padding: 30px 10px;
+            background-color: orange;
+            color: white;
+        }
+        .banner h1{
+            margin: 0;
+        }
+        .heading{
+            text-align: center;
+            margin: 25px 0 10px 0;
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+        .card{
+            background-color: white;
+            width: 180px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .circle{
+            background-color: orange;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: 0 auto;
+            line-height: 60px;
+            font-weight: bold;
+        }
+        .card h3{
+            margin: 10px 0 5px 0;
+        }
+        .card p{
+            color: gray;
+            margin: 3px 0;
+        }
+        .price{
+            color: green;
+            font-weight: bold;
+        }
+        button{
+            background-color: orange;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        .footer{
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px){
+            .links{
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 55px;
+                left: 0;
+                width: 100%;
+                background-color: #222;
+                padding: 10px 0;
+            }
+            .links a{
+                padding: 10px 20px;
+            }
+            .hamburger{
+                display: block;
+            }
+            #menu-toggle:checked ~ .links{
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">Foodie</div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Pizza</a>
+            <a href="#">Burger</a>
+            <a href="#">Drinks</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="actions">
+            <a href="#">Cart</a>
+            <a href="#">Login</a>
+        </div>
+    </div>
+
+    <div class="banner">
+        <h1>Welcome to Foodie!</h1>
+        <p>Order your favourite food online.</p>
+    </div>
+
+    <h2 class="heading">Our Menu</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="circle">PZ</div>
+            <h3>Pizza</h3>
+            <p>Cheese Pizza</p>
+            <p class="price">Rs. 299</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="circle">BG</div>
+            <h3>Burger</h3>
+            <p>Veg Burger</p>
+            <p class="price">Rs. 99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="circle">PS</div>
+            <h3>Pasta</h3>
+            <p>White Sauce Pasta</p>
+            <p class="price">Rs. 199</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="circle">DR</div>
+            <h3>Cold Drink</h3>
+            <p>Coke 750ml</p>
+            <p class="price">Rs. 60</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="circle">SW</div>
+            <h3>Sandwich</h3>
+            <p>Grilled Sandwich</p>
+            <p class="price">Rs. 79</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="circle">IC</div>
+            <h3>Ice Cream</h3>
+            <p>Chocolate Ice Cream</p>
+            <p class="price">Rs. 120</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Copyright 2026 Foodie - Food Ordering Website</p>
+    </div>
+
+</body>
+</html>
