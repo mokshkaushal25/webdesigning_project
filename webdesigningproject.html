@@ -12,8 +12,6 @@
             margin: 0;
             background-color: #f5f5f5;
         }
-
-        /* Navigation Bar  */
         .navbar{
             display: flex;
             justify-content: space-between;
@@ -21,7 +19,6 @@
             background-color: #222;
             color: white;
             padding: 15px 20px;
-            position: relative;
         }
         .logo{
             font-size: 20px;
@@ -33,15 +30,9 @@
             margin: 0 10px;
             font-size: 14px;
         }
-        #menu-toggle{
-            display: none;
+        .links a:hover, .actions a:hover{
+            color: orange;
         }
-        .hamburger{
-            display: none;
-            font-size: 25px;
-            cursor: pointer;
-        }
-
         .banner{
             text-align: center;
             padding: 30px 10px;
@@ -64,8 +55,7 @@
             background-color: white;
             padding: 20px;
             margin: 20px 0 20px 20px;
-            border-radius: 10px;
-            height: fit-content;
+            border: 1px solid #dddddd;
         }
         .sidebar h3{
             margin-top: 0;
@@ -96,14 +86,11 @@
             background-color: white;
             padding: 15px;
             text-align: center;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border: 1px solid #dddddd;
         }
         .card img{
             width: 100%;
             height: 120px;
-            object-fit: cover;
-            border-radius: 10px;
         }
         .card h3{
             margin: 10px 0 5px 0;
@@ -121,12 +108,8 @@
             color: white;
             padding: 8px 15px;
             border: none;
-            border-radius: 5px;
             margin-top: 10px;
-            cursor: pointer;
         }
-
-        /* Login Form */
         .login-area{
             padding: 20px;
         }
@@ -136,8 +119,7 @@
             background-color: white;
             margin: 0 auto;
             padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border: 1px solid #dddddd;
         }
         .form-box h2{
             text-align: center;
@@ -159,7 +141,6 @@
             width: 100%;
             padding: 10px;
             border: 1px solid #cccccc;
-            border-radius: 5px;
             font-size: 14px;
             font-family: Arial;
         }
@@ -174,12 +155,9 @@
             color: white;
             padding: 12px;
             border: none;
-            border-radius: 5px;
             font-size: 16px;
             margin-top: 20px;
-            cursor: pointer;
         }
-
         .footer{
             background-color: #222;
             color: white;
@@ -195,26 +173,16 @@
             text-decoration: none;
             margin: 0 5px;
         }
-
         @media (max-width: 768px){
-            .links{
-                display: none;
+            .navbar{
                 flex-direction: column;
-                position: absolute;
-                top: 55px;
-                left: 0;
-                width: 100%;
-                background-color: #222;
-                padding: 10px 0;
+                gap: 10px;
+                text-align: center;
             }
-            .links a{
-                padding: 10px 20px;
-            }
-            .hamburger{
-                display: block;
-            }
-            #menu-toggle:checked ~ .links{
+            .links{
                 display: flex;
+                flex-direction: column;
+                gap: 10px;
             }
             .main{
                 flex-direction: column;
@@ -236,7 +204,6 @@
                 grid-template-columns: repeat(2, 1fr);
             }
         }
-
         @media (max-width: 480px){
             .container{
                 grid-template-columns: 1fr;
@@ -250,12 +217,8 @@
 </head>
 <body>
 
-    <!-- Navigation Bar -->
     <div class="navbar">
         <div class="logo">Foodie</div>
-
-        <input type="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="hamburger">&#9776;</label>
 
         <div class="links">
             <a href="#">Home</a>
@@ -349,7 +312,6 @@
 
     </div>
 
-    <!-- Login Form -->
     <div class="login-area" id="login">
         <div class="form-box">
             <h2>Login / Register</h2>
@@ -409,3 +371,11 @@
 
 </body>
 </html>
+
+       
+       
+            
+       
+             
+       
+               
